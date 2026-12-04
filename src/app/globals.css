@@ -84,7 +84,8 @@ section[id] { scroll-margin-top: 24px; }
 .article-intro h1 { font-size: 24px; font-weight: 600; line-height: 32px; margin-bottom: 16px; }
 .article-intro > p { font-size: 20px; line-height: 1.6; font-weight: 500; color: #595959; }
 .article-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; line-height: 1.7; color: #767676; margin-top: 24px; }
-.article-link { display: inline-block; font-size: 15px; margin-top: 18px; color: #595959; }
+.article-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 18px; }
+.article-link { display: inline-block; font-size: 15px; color: #595959; }
 .article-link:hover { color: #202020; text-decoration: underline; text-underline-offset: 4px; }
 .article-figure { margin: 40px 0 48px; }
 .article-figure img { width: 100%; height: auto; }
