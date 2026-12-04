@@ -14,7 +14,7 @@ Live at [www.furkantitiz.dev](https://www.furkantitiz.dev).
 | `/ai-workflow` | Interactive architecture, operating loops, connected infrastructure, control model, and the Stylefinden application |
 | `/work/stylefinden` | Stylefinden product and engineering overview |
 | `/work/wakesay` | WakeSay's couples-focused product direction and engineering overview |
-| `/work/visual-plate` | Visual Plate development overview |
+| `/work/visual-plate` | Visual Plate App Store release and engineering overview |
 | `/work/museum-of-my-mind` | Personal image archive overview |
 
 All routes are statically prerendered at build time. This portfolio has no
@@ -56,8 +56,8 @@ workflow article use the same 640px column. Project content is maintained in
 
 Project preview assets in `public/work/` come from the live Stylefinden and
 Museum of My Mind sites, plus the WakeSay and Visual Plate application icons.
-WakeSay and Visual Plate are identified as in development, with no invented
-launch links or results. Colors use shared CSS variables and
+WakeSay is identified as in development. Visual Plate is available on the
+App Store, with links to its listing and companion website. Colors use shared CSS variables and
 `prefers-color-scheme`, without a theme toggle or client-side theme state.
 
 ## Verifying a change

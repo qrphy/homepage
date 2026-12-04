@@ -38,19 +38,20 @@ export const projects = [
   {
     slug: "visual-plate",
     name: "Visual Plate",
-    status: "In development",
+    status: "Live on the App Store",
     summary: "Understand the menu before you order.",
-    description: "An AI-assisted iPhone app for travelers to scan unfamiliar menus, recognize dishes, and understand what they are about to order.",
+    description: "An AI-assisted iPhone app, available on the App Store, for travelers to scan unfamiliar menus, recognize dishes, and understand what they are about to order.",
     role: "Product design & engineering",
     image: "/work/visualplate-chef.png",
     imageAlt: "Visual Plate app icon featuring a smiling chef on a warm coral background",
     imageWidth: 1024,
     imageHeight: 1024,
     url: "https://visualplate.app",
+    appStoreUrl: "https://apps.apple.com/app/id6825001762",
     stack: ["Figma", "SwiftUI", "Vision", "Supabase", "StoreKit", "AI dish matching"],
     sections: [
-      { title: "What I’m building", text: "The first release focuses on scanning menus, exploring dish images and descriptions, and saving favorites in a personal library. A short onboarding introduces the app, while a profile brings together account settings, subscriptions, and character customization." },
-      { title: "Design and development", text: "I design and build the native iPhone app and its companion website. I used Figma to design the app screens and prototype animations, including the chef character’s expressions and the menu capture and scanning sequence. These prototypes guide the implementation in code. A warm chef character anchors the visual identity, with a light interface and small animations that make the scanning process easier to follow. The website introduces the app and its planned monthly subscriptions; purchases will take place in the app." },
+      { title: "The app", text: "The app brings together scanning menus, exploring dish images and descriptions, and saving favorites in a personal library. A short onboarding introduces the app, while a profile brings together account settings, subscriptions, and character customization." },
+      { title: "Design and development", text: "I design and build the native iPhone app and its companion website. I used Figma to design the app screens and prototype animations, including the chef character’s expressions and the menu capture and scanning sequence. These prototypes guide the implementation in code. A warm chef character anchors the visual identity, with a light interface and small animations that make the scanning process easier to follow. The companion website introduces the app, which is now available on the App Store with in-app subscriptions." },
     ],
   },
   {
@@ -83,7 +84,7 @@ export const engineeringNotes: Record<string, { title: string; text: string }[]>
   ],
   "visual-plate": [
     { title: "A translation is only part of the answer", text: "The scanning flow is designed around on-device menu text recognition and dish matching, with images and descriptions that help explain unfamiliar dishes." },
-    { title: "Keep uncertainty visible", text: "Dish identity, imagery, and information confidence are treated separately. The backend is being developed to check existing dish records before requesting AI output, while keeping access rights and usage limits on the server." },
+    { title: "Keep uncertainty visible", text: "Dish identity, imagery, and information confidence are treated separately. The backend checks existing dish records before requesting AI output, while keeping access rights and usage limits on the server." },
   ],
   "museum-of-my-mind": [
     { title: "Let the photographs lead", text: "A full-screen gallery keeps attention on the archive. Cloudinary delivery and connection-aware incremental loading support exploring imagery across devices." },
