@@ -80,7 +80,7 @@ export default function Home() {
           <a href="https://www.linkedin.com/in/furkan-titiz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <span className="social-icon linkedin-icon" aria-hidden="true"><Image className="social-brand-icon" src="/social/linkedin.png" alt="" width={840} height={779} /></span>
           </a>
-          <a href="/Furkan-Titiz-CV.pdf">CV</a>
+          <a className="font-semibold" href="/Furkan-Titiz-CV.pdf">CV</a>
         </nav>
       </header>
 
