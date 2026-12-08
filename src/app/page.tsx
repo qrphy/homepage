@@ -67,7 +67,7 @@ export default function Home() {
         <Image className="profile-avatar" src="/profile.jpg" alt="Furkan Titiz" width={64} height={64} priority />
         <h1>Furkan Titiz</h1>
         <p>I’m an AI engineer building web and iOS apps with multi-agent development workflows.</p>
-        <nav className="personal-links" aria-label="Contact and profiles">
+        <nav className="personal-links" aria-label="Contact, profiles, and CV">
           <a href="mailto:furkan@furkantitiz.dev" aria-label="Email">
             <svg className="social-icon social-mail-icon" width="22" height="18" viewBox="0 0 28 24" aria-hidden="true">
               <defs><mask id="email-logo-mask"><rect y="1" width="28" height="22" rx="3" fill="white" /><path d="m3 6 11 8 11-8" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></mask></defs>
@@ -80,10 +80,9 @@ export default function Home() {
           <a href="https://www.linkedin.com/in/furkan-titiz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <span className="social-icon linkedin-icon" aria-hidden="true"><Image className="social-brand-icon" src="/social/linkedin.png" alt="" width={840} height={779} /></span>
           </a>
+          <a href="/Furkan-Titiz-CV.pdf">CV</a>
         </nav>
       </header>
-
-      <p className="personal-links"><a href="/Furkan-Titiz-CV.pdf">CV (EN)</a><a href="/Furkan-Titiz-CV-TR.pdf">CV (TR)</a></p>
 
       <section className="personal-section" aria-labelledby="writing-heading">
         <h2 id="writing-heading">Writing</h2>
