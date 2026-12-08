@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     template: "%s | Furkan Titiz",
   },
   description:
-    "Product engineer building Stylefinden and Visual Plate, with experience in web, native iOS, applied AI, and multi-agent development workflows.",
+    "Software engineer building web and native iOS applications and designing multi-agent development workflows with project memory and verification.",
   keywords: [
     "Furkan Titiz",
-    "Product Engineer",
+    "Software Engineer",
     "Applied AI",
     "Agentic Systems",
     "Next.js Developer",
@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     "Tailwind CSS",
     "Web Developer",
     "Co-Founder",
-    "STYLEFINDEN",
+    "Stylefinden",
     "Portfolio",
-    "Full-Stack Product Engineering",
+    "Multi-Agent Development Workflows",
   ],
   openGraph: {
     title: "Furkan Titiz",
     description:
-      "Product engineer building Stylefinden and Visual Plate, with experience in web, native iOS, applied AI, and multi-agent development workflows.",
+      "Software engineer building web and native iOS applications and designing multi-agent development workflows with project memory and verification.",
     url: "https://www.furkantitiz.dev",
     siteName: "Furkan Titiz",
     locale: "en_US",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Furkan Titiz — Product Engineer",
+        alt: "Furkan Titiz — Software Engineer",
       },
     ],
   },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Furkan Titiz",
     description:
-      "Product engineer building Stylefinden and Visual Plate, with experience in web, native iOS, applied AI, and multi-agent development workflows.",
+      "Software engineer building web and native iOS applications and designing multi-agent development workflows with project memory and verification.",
     images: ["/opengraph-image"],
   },
   manifest: "/site.webmanifest?v=20261003-2",

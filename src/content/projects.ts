@@ -13,7 +13,7 @@ export const projects = [
     url: "https://stylefinden.com",
     stack: ["Next.js", "TypeScript", "Sanity", "Supabase", "Resend", "Vercel"],
     sections: [
-      { title: "My work", text: "I built the platform from scratch and own the product engineering end to end: the application, CMS architecture, data systems, transactional email, analytics, and deployment." },
+      { title: "My work", text: "I built the platform from scratch and own the software development end to end: the application, CMS architecture, data systems, transactional email, analytics, and deployment." },
       { title: "Behind the scenes", text: "Stylefinden is also the production environment for my agentic engineering system. Project memory, specialist agents, reusable skills, and verification support development and content operations. I retain responsibility for architecture and production decisions." },
     ],
   },

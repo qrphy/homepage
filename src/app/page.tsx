@@ -7,7 +7,7 @@ import { projects } from "@/content/projects";
 const siteUrl = "https://www.furkantitiz.dev";
 const personId = `${siteUrl}/#person`;
 const siteDescription =
-  "Product engineer building web and native iOS products, including Stylefinden and Visual Plate, with applied AI and agentic development workflows.";
+  "Software engineer building web and native iOS applications and designing multi-agent development workflows with project memory and verification.";
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -18,7 +18,7 @@ const structuredData = {
       name: "Furkan Titiz",
       url: siteUrl,
       image: `${siteUrl}/opengraph-image`,
-      jobTitle: "Product Engineer",
+      jobTitle: "Software Engineer",
       description: siteDescription,
       sameAs: [
         "https://www.linkedin.com/in/furkan-titiz/",
@@ -32,7 +32,7 @@ const structuredData = {
       knowsAbout: [
         "Agentic AI systems",
         "AI engineering",
-        "Full-stack product engineering",
+        "Full-stack software development",
         "Next.js",
         "Sanity",
         "Supabase",
@@ -43,7 +43,7 @@ const structuredData = {
       "@type": "ProfilePage",
       "@id": `${siteUrl}/#profile`,
       url: siteUrl,
-      name: "Furkan Titiz | Product Engineer",
+      name: "Furkan Titiz | Software Engineer",
       description: siteDescription,
       mainEntity: { "@id": personId },
       isPartOf: { "@id": `${siteUrl}/#website` },
@@ -66,7 +66,7 @@ export default function Home() {
       <header className="personal-intro">
         <Image className="profile-avatar" src="/profile.jpg" alt="Furkan Titiz" width={64} height={64} priority />
         <h1>Furkan Titiz</h1>
-        <p>I build web and native iOS products. I’m the co-founder and lead developer of <a href="https://stylefinden.com" target="_blank" rel="noopener noreferrer">Stylefinden</a> across three markets. I also built <Link href="/work/visual-plate">Visual Plate</Link>, live on the App Store.</p>
+        <p>I’m a software engineer building web and native iOS applications. I designed a multi-agent development system that connects coding agents, project memory, and verification. I’m the co-founder and lead developer of <a href="https://stylefinden.com" target="_blank" rel="noopener noreferrer">Stylefinden</a> across three markets. I also built <Link href="/work/visual-plate">Visual Plate</Link>, live on the App Store.</p>
         <nav className="personal-links" aria-label="Contact and profiles">
           <a href="mailto:furkan@furkantitiz.dev" aria-label="Email">
             <svg className="social-icon social-mail-icon" width="22" height="18" viewBox="0 0 28 24" aria-hidden="true">
