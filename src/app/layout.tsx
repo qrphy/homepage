@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     template: "%s | Furkan Titiz",
   },
   description:
-    "Software engineer building web and native iOS applications and designing multi-agent development workflows with project memory and verification.",
+    "AI engineer building multi-agent systems for software development, with project memory, tool access, and code verification.",
   keywords: [
     "Furkan Titiz",
-    "Software Engineer",
+    "AI Engineer",
     "Applied AI",
     "Agentic Systems",
     "Next.js Developer",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Furkan Titiz",
     description:
-      "Software engineer building web and native iOS applications and designing multi-agent development workflows with project memory and verification.",
+      "AI engineer building multi-agent systems for software development, with project memory, tool access, and code verification.",
     url: "https://www.furkantitiz.dev",
     siteName: "Furkan Titiz",
     locale: "en_US",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Furkan Titiz — Software Engineer",
+        alt: "Furkan Titiz — AI Engineer",
       },
     ],
   },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Furkan Titiz",
     description:
-      "Software engineer building web and native iOS applications and designing multi-agent development workflows with project memory and verification.",
+      "AI engineer building multi-agent systems for software development, with project memory, tool access, and code verification.",
     images: ["/opengraph-image"],
   },
   manifest: "/site.webmanifest?v=20261003-2",

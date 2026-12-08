@@ -35,7 +35,7 @@ test("WakeSay reflects the couples-focused direction and uses an app icon", asyn
 test("homepage states the positioning and production proof", async () => {
   const source = await read("src/app/page.tsx");
 
-  assert.match(source, /Furkan Titiz \| Software Engineer/);
+  assert.match(source, /Furkan Titiz \| AI Engineer/);
   assert.match(source, /Co-Founder & Lead Developer/);
   assert.match(source, /Stylefinden/);
 
@@ -90,10 +90,10 @@ test("system page documents operating loops, infrastructure, and control", async
   assert.match(source, />\s*Control Model\s*</);
 });
 
-test("metadata reflects software engineering and multi-agent development", async () => {
+test("metadata reflects AI engineering and multi-agent development", async () => {
   const source = await read("src/app/layout.tsx");
 
-  assert.match(source, /Software Engineer/);
+  assert.match(source, /AI Engineer/);
   assert.match(source, /Multi-Agent Development Workflows/);
   assert.match(source, /Stylefinden/);
 });
