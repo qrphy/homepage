@@ -21,7 +21,7 @@ test("project sections are rendered directly and the layout uses only Inter", as
 
 test("WakeSay reflects the couples-focused direction and uses an app icon", async () => {
   const source = await read("src/content/projects.ts");
-  const wakesay = source.slice(source.indexOf('slug: "wakesay"'), source.indexOf('slug: "visual-plate"'));
+  const wakesay = source.slice(source.indexOf('slug: "wakesay"'), source.indexOf('slug: "museum-of-my-mind"'));
   assert.match(wakesay, /name: "WakeSay"/);
   assert.match(wakesay, /for couples/);
   assert.match(wakesay, /real voice recordings/);
@@ -35,7 +35,7 @@ test("WakeSay reflects the couples-focused direction and uses an app icon", asyn
 test("homepage states the positioning and production proof", async () => {
   const source = await read("src/app/page.tsx");
 
-  assert.match(source, /AI Engineer building agentic systems/);
+  assert.match(source, /Furkan Titiz \| Product Engineer/);
   assert.match(source, /Co-Founder & Lead Developer/);
   assert.match(source, /Stylefinden/);
 
@@ -90,10 +90,10 @@ test("system page documents operating loops, infrastructure, and control", async
   assert.match(source, />\s*Control Model\s*</);
 });
 
-test("metadata reflects the AI engineering position", async () => {
+test("metadata reflects product engineering and applied AI", async () => {
   const source = await read("src/app/layout.tsx");
 
-  assert.match(source, /AI Engineer/);
+  assert.match(source, /Product Engineer/);
   assert.match(source, /Agentic Systems/);
   assert.match(source, /Stylefinden/);
 });

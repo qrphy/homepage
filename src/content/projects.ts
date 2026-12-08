@@ -3,7 +3,7 @@ export const projects = [
     slug: "stylefinden",
     name: "Stylefinden",
     status: "Live",
-    summary: "A place to discover personal style.",
+    summary: "A live fashion discovery platform for the US, Germany, and the UK.",
     description: "A fashion discovery and editorial platform that brings together outfits, hairstyles, body-shape guides, and style inspiration.",
     role: "Co-Founder & Lead Developer",
     image: "/work/stylefinden-home.png",
@@ -18,28 +18,10 @@ export const projects = [
     ],
   },
   {
-    slug: "wakesay",
-    name: "WakeSay",
-    status: "In development",
-    summary: "A shared morning, even when you are apart.",
-    description: "An iPhone app in development for couples to share morning and bedtime routines, exchange real voice recordings, and build habits together.",
-    role: "Product design & engineering",
-    image: "/work/wakesay-icon.png",
-    imageAlt: "WakeSay app icon",
-    imageWidth: 1024,
-    imageHeight: 1024,
-    url: null,
-    stack: ["SwiftUI", "AlarmKit", "AVFoundation", "Supabase", "StoreKit"],
-    sections: [
-      { title: "What I’m building", text: "A shared routine for two: preparing an alarm for a partner, waking up to their recorded voice, and leaving a message for the morning. The new product direction also explores shared goals, achievements, and playful morning challenges, with a full interface redesign in progress." },
-      { title: "My work", text: "I own product design and native iOS engineering, from pairing and sharing permissions to audio recording, alarm scheduling, and subscriptions. WakeSay is moving from an AI-voice alarm concept toward human connection; the new direction is in development, not a released feature set." },
-    ],
-  },
-  {
     slug: "visual-plate",
     name: "Visual Plate",
     status: "Live on the App Store",
-    summary: "Understand the menu before you order.",
+    summary: "Scan unfamiliar menus with Visual Plate, live on the App Store.",
     description: "An AI-assisted iPhone app, available on the App Store, for travelers to scan unfamiliar menus, recognize dishes, and understand what they are about to order.",
     role: "Product design & engineering",
     image: "/work/visualplate-chef.png",
@@ -52,6 +34,24 @@ export const projects = [
     sections: [
       { title: "The app", text: "The app brings together scanning menus, exploring dish images and descriptions, and saving favorites in a personal library. A short onboarding introduces the app, while a profile brings together account settings, subscriptions, and character customization." },
       { title: "Design and development", text: "I design and build the native iPhone app and its companion website. I used Figma to design the app screens and prototype animations, including the chef character’s expressions and the menu capture and scanning sequence. These prototypes guide the implementation in code. A warm chef character anchors the visual identity, with a light interface and small animations that make the scanning process easier to follow. The companion website introduces the app, which is now available on the App Store with in-app subscriptions." },
+    ],
+  },
+  {
+    slug: "wakesay",
+    name: "WakeSay",
+    status: "In development",
+    summary: "Shared alarms and routines for couples, in development.",
+    description: "An iPhone app in development for couples to share morning and bedtime routines, exchange real voice recordings, and build habits together.",
+    role: "Product design & engineering",
+    image: "/work/wakesay-icon.png",
+    imageAlt: "WakeSay app icon",
+    imageWidth: 1024,
+    imageHeight: 1024,
+    url: null,
+    stack: ["SwiftUI", "AlarmKit", "AVFoundation", "Supabase", "StoreKit"],
+    sections: [
+      { title: "What I’m building", text: "A shared routine for two: preparing an alarm for a partner, waking up to their recorded voice, and leaving a message for the morning. The new product direction also explores shared goals, achievements, and playful morning challenges, with a full interface redesign in progress." },
+      { title: "My work", text: "I own product design and native iOS engineering, from pairing and sharing permissions to audio recording, alarm scheduling, and subscriptions. WakeSay is moving from an AI-voice alarm concept toward human connection; the new direction is in development, not a released feature set." },
     ],
   },
   {
@@ -75,7 +75,7 @@ export const projects = [
 
 export const engineeringNotes: Record<string, { title: string; text: string }[]> = {
   stylefinden: [
-    { title: "Treat AI output as application data", text: "LLM workflows use structured outputs and Zod validation, with request rate limiting and human review. The application checks what a model returns before relying on it." },
+    { title: "Validate model output before use", text: "In an earlier version, I integrated four LLM workflows using Anthropic and the Vercel AI SDK. The workflows used structured outputs, Zod validation, rate limiting, and human review. Those generation endpoints have since been retired." },
     { title: "Build for multiple markets", text: "Localization includes canonical and hreflang architecture alongside content and product feeds. Vitest and Playwright checks cover UI, APIs, localization, and SEO behavior." },
   ],
   wakesay: [

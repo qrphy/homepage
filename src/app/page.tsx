@@ -7,7 +7,7 @@ import { projects } from "@/content/projects";
 const siteUrl = "https://www.furkantitiz.dev";
 const personId = `${siteUrl}/#person`;
 const siteDescription =
-  "AI Engineer and Co-Founder of Stylefinden, building web products, iOS apps, and agentic systems with thoughtful interfaces and verified engineering workflows.";
+  "Product engineer building web and native iOS products, including Stylefinden and Visual Plate, with applied AI and agentic development workflows.";
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -18,7 +18,7 @@ const structuredData = {
       name: "Furkan Titiz",
       url: siteUrl,
       image: `${siteUrl}/opengraph-image`,
-      jobTitle: "AI Engineer",
+      jobTitle: "Product Engineer",
       description: siteDescription,
       sameAs: [
         "https://www.linkedin.com/in/furkan-titiz/",
@@ -43,7 +43,7 @@ const structuredData = {
       "@type": "ProfilePage",
       "@id": `${siteUrl}/#profile`,
       url: siteUrl,
-      name: "Furkan Titiz | AI Engineer building agentic systems",
+      name: "Furkan Titiz | Product Engineer",
       description: siteDescription,
       mainEntity: { "@id": personId },
       isPartOf: { "@id": `${siteUrl}/#website` },
@@ -66,7 +66,7 @@ export default function Home() {
       <header className="personal-intro">
         <Image className="profile-avatar" src="/profile.jpg" alt="Furkan Titiz" width={64} height={64} priority />
         <h1>Furkan Titiz</h1>
-        <p>I’m an AI engineer in Türkiye, building web and iOS products. Currently co-founding <a href="https://stylefinden.com" target="_blank" rel="noopener noreferrer">Stylefinden</a> and making apps of my own.</p>
+        <p>I build web and native iOS products. I’m the co-founder and lead developer of <a href="https://stylefinden.com" target="_blank" rel="noopener noreferrer">Stylefinden</a> across three markets. I also built <Link href="/work/visual-plate">Visual Plate</Link>, live on the App Store.</p>
         <nav className="personal-links" aria-label="Contact and profiles">
           <a href="mailto:furkan@furkantitiz.dev" aria-label="Email">
             <svg className="social-icon social-mail-icon" width="22" height="18" viewBox="0 0 28 24" aria-hidden="true">
@@ -82,6 +82,8 @@ export default function Home() {
           </a>
         </nav>
       </header>
+
+      <p className="personal-links"><a href="/Furkan-Titiz-CV.pdf">CV (EN)</a><a href="/Furkan-Titiz-CV-TR.pdf">CV (TR)</a></p>
 
       <section className="personal-section" aria-labelledby="writing-heading">
         <h2 id="writing-heading">Writing</h2>

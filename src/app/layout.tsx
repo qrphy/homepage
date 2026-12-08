@@ -20,10 +20,11 @@ export const metadata: Metadata = {
     template: "%s | Furkan Titiz",
   },
   description:
-    "AI Engineer and Co-Founder of Stylefinden, building web products, iOS apps, and agentic systems with thoughtful interfaces and verified engineering workflows.",
+    "Product engineer building Stylefinden and Visual Plate, with experience in web, native iOS, applied AI, and multi-agent development workflows.",
   keywords: [
     "Furkan Titiz",
-    "AI Engineer",
+    "Product Engineer",
+    "Applied AI",
     "Agentic Systems",
     "Next.js Developer",
     "React Developer",
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Furkan Titiz",
     description:
-      "AI Engineer and Co-Founder of Stylefinden, building web products, iOS apps, and agentic systems with thoughtful interfaces and verified engineering workflows.",
+      "Product engineer building Stylefinden and Visual Plate, with experience in web, native iOS, applied AI, and multi-agent development workflows.",
     url: "https://www.furkantitiz.dev",
     siteName: "Furkan Titiz",
     locale: "en_US",
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Furkan Titiz — AI Engineer building agentic systems",
+        alt: "Furkan Titiz — Product Engineer",
       },
     ],
   },
@@ -57,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Furkan Titiz",
     description:
-      "AI Engineer and Co-Founder of Stylefinden, building web products, iOS apps, and agentic systems with thoughtful interfaces and verified engineering workflows.",
+      "Product engineer building Stylefinden and Visual Plate, with experience in web, native iOS, applied AI, and multi-agent development workflows.",
     images: ["/opengraph-image"],
   },
   manifest: "/site.webmanifest?v=20261003-2",

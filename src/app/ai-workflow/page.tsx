@@ -52,7 +52,7 @@ const graphNodes = [
     y: 50,
     size: "lg",
     description:
-      "A durable context layer for each project's decisions, constraints, code, research, and history.",
+      "Brain is my Markdown knowledge base for dated decisions, project summaries, research, and links to source evidence.",
   },
   {
     id: "orchestrator",
@@ -212,6 +212,24 @@ export default function AiWorkflowPage() {
           <div><h3>Context before action</h3><p>Each task starts with the relevant code, project constraints, and prior decisions. I keep context focused on the problem rather than loading everything. Useful findings return to project memory so the next session can build on them.</p></div>
           <div><h3>Specialized work</h3><p>Work is scoped into manageable steps. Agents bring roles such as planning, implementation, and review; skills provide reusable methods for those roles. The combination depends on the task, with more scrutiny for changes that affect production.</p></div>
           <div><h3>Evidence before release</h3><p>A generated change is a candidate, not a finished result. Tests, builds, browser checks, and review help establish what works. Findings can send the task back for revision before I decide whether it is ready.</p></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="retrieval-heading" className="system-explanation">
+        <h2 id="retrieval-heading">From a project decision to a verified answer</h2>
+        <div className="system-principles">
+          <div>
+            <h3>File-based RAG</h3>
+            <p>When I ask why Stylefinden changed its German indexing policy, the agent follows the project index to the dated decision in Brain. It reads the relevant passage before explaining the reasoning. For the current state of a page, it checks the live URL and its indexing directives. The vault stores decision history, while the live response provides current evidence.</p>
+          </div>
+          <div>
+            <h3>Context engineering</h3>
+            <p>The agent starts with a short project briefing. For this task it adds the relevant market config, the decision record, and the live page evidence. An independent reviewer can work from the acceptance criteria and relevant diff. This limits repeated context across agents.</p>
+          </div>
+          <div>
+            <h3>MCP tool access</h3>
+            <p>I configured a filesystem Model Context Protocol (MCP) server so Claude Code can use file tools in the Stylefinden repository’s documentation and source directories. Agents reach Brain’s decision records through the vault path in the project instructions.</p>
+          </div>
         </div>
       </section>
 
