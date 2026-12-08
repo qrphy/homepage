@@ -66,7 +66,7 @@ export default function Home() {
       <header className="personal-intro">
         <Image className="profile-avatar" src="/profile.jpg" alt="Furkan Titiz" width={64} height={64} priority />
         <h1>Furkan Titiz</h1>
-        <p>I’m an AI engineer building multi-agent systems for software development. I bring together coding agents, project memory, and code verification to build web and native iOS applications. I’m the co-founder and lead developer of <a href="https://stylefinden.com" target="_blank" rel="noopener noreferrer">Stylefinden</a> across three markets. I also built <Link href="/work/visual-plate">Visual Plate</Link>, live on the App Store.</p>
+        <p>I’m an AI engineer building web and iOS apps with multi-agent development workflows.</p>
         <nav className="personal-links" aria-label="Contact and profiles">
           <a href="mailto:furkan@furkantitiz.dev" aria-label="Email">
             <svg className="social-icon social-mail-icon" width="22" height="18" viewBox="0 0 28 24" aria-hidden="true">
