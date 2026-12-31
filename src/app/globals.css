@@ -44,7 +44,7 @@ button, summary { -webkit-tap-highlight-color: transparent; }
 .portfolio-shell { width: min(var(--page-width), calc(100% - 48px)); margin: 0 auto; padding: 96px 0 48px; }
 .portfolio-shell > section { margin-top: 64px; }
 .system-page { width: min(720px, calc(100% - 48px)); }
-.system-page svg [role="button"]:focus-visible { outline: none; }
+.system-page svg [role="button"]:focus { outline: none; }
 .system-page svg [role="button"]:focus-visible circle { stroke: #424242; stroke-width: .6; }
 section[id] { scroll-margin-top: 24px; }
 
@@ -144,7 +144,8 @@ section[id] { scroll-margin-top: 24px; }
 .article-link, .project-index a:hover .project-index-description { color: var(--color-body); }
 .article-back a, .project-index-description, .article-figure figcaption, .plain-entry > span,
 .workflow-article .workflow-chain, .workflow-article .workflow-skills, .workflow-service dd,
-.workflow-article [aria-live="polite"] p, .graph-reset { color: var(--color-muted); }
+.workflow-article [aria-live="polite"] p, .graph-reset, .graph-hint { color: var(--color-muted); }
+.graph-detail-title { color: var(--color-ink); }
 .graph-reset:hover { color: var(--color-ink); }
 .system-page svg [role="button"]:focus-visible circle { stroke: var(--color-focus); }
 

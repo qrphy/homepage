@@ -515,14 +515,14 @@ export default function WorkflowGraph({ nodes, satellites, edges, coreId }: Prop
         reset view
       </button>
 
-      <div className="pointer-events-none absolute bottom-0 left-0 right-0 flex items-baseline justify-between gap-4 text-[11px] text-gray-600">
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 flex items-baseline justify-between gap-4 text-[11px] graph-hint">
         <span className="sm:hidden">drag or tap a node · pinch to zoom</span>
         <span className="hidden sm:inline">drag or tab through nodes · scroll to zoom</span>
 
       </div>
       </div>
-      <div className="mt-4 min-h-20 border-t border-gray-200 pt-4" aria-live="polite" aria-atomic="true">
-        {detail ? <><div className="text-xs font-medium text-gray-800">{detail.label}</div><p className="mt-1 text-xs leading-relaxed text-gray-600">{detail.description}</p></> : <p className="text-xs leading-relaxed text-gray-600">Select a node to explore its role in the system.</p>}
+      <div className="mt-4 min-h-20 pt-4" aria-live="polite" aria-atomic="true">
+        {detail ? <><div className="graph-detail-title text-sm font-medium">{detail.label}</div><p className="mt-1 text-xs leading-relaxed">{detail.description}</p></> : <p className="text-xs leading-relaxed">Select a node to explore its role in the system.</p>}
       </div>
     </div>
   );

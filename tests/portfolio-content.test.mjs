@@ -122,6 +122,13 @@ test("system page credits the sources it draws on", async () => {
   }
 });
 
+test("graph text follows the light and dark theme colors", async () => {
+  const graph = await read("src/app/ai-workflow/graph.tsx");
+
+  assert.doesNotMatch(graph, /(text|border)-gray-\d+/);
+  assert.match(graph, /className="graph-detail-title /);
+});
+
 test("system page shows when it was last updated", async () => {
   const page = await read("src/app/ai-workflow/page.tsx");
   const sitemap = await read("src/app/sitemap.ts");
