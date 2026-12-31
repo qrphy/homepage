@@ -378,7 +378,7 @@ export default function AiWorkflowPage() {
               <h3>
                 {source.name}:{" "}
                 <a href={source.url} target="_blank" rel="noopener noreferrer">
-                  {source.title}{"\u00a0"}<span aria-hidden="true">↗</span>
+                  {source.title}
                 </a>
               </h3>
               <p>{source.influence}</p>
@@ -386,7 +386,7 @@ export default function AiWorkflowPage() {
           ))}
         </ul>
       </section>
-      <footer className="article-footer"><Link href="/">All writing</Link><Link href="/work/stylefinden">Stylefinden <span aria-hidden="true">→</span></Link></footer>
+      <footer className="article-footer"><Link href="/">All writing</Link><Link href="/work/stylefinden">Stylefinden</Link></footer>
     </main>
   );
 }

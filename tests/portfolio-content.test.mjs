@@ -129,6 +129,16 @@ test("graph text follows the light and dark theme colors", async () => {
   assert.match(graph, /className="graph-detail-title /);
 });
 
+test("links carry no arrow icons", async () => {
+  for (const file of [
+    "src/app/page.tsx",
+    "src/app/ai-workflow/page.tsx",
+    "src/app/work/[slug]/page.tsx",
+  ]) {
+    assert.doesNotMatch(await read(file), /[\u2190-\u21ff]/, `arrow in ${file}`);
+  }
+});
+
 test("system page shows when it was last updated", async () => {
   const page = await read("src/app/ai-workflow/page.tsx");
   const sitemap = await read("src/app/sitemap.ts");

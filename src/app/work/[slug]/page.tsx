@@ -35,7 +35,7 @@ export default async function ProjectPage({ params }: Props) {
     <main className="portfolio-shell project-article">
       <SiteIdentity />
       <article>
-        <header className="article-intro"><h1>{project.name}</h1><p>{project.description}</p><div className="article-meta"><span>{project.role}</span><span>{project.status}</span></div><div className="article-links">{project.url && <a className="article-link" href={project.url} target="_blank" rel="noopener noreferrer">Visit {project.name} <span aria-hidden="true">↗</span></a>}{"appStoreUrl" in project && <a className="article-link" href={project.appStoreUrl} target="_blank" rel="noopener noreferrer">Download on the App Store <span aria-hidden="true">↗</span></a>}</div></header>
+        <header className="article-intro"><h1>{project.name}</h1><p>{project.description}</p><div className="article-meta"><span>{project.role}</span><span>{project.status}</span></div><div className="article-links">{project.url && <a className="article-link" href={project.url} target="_blank" rel="noopener noreferrer">Visit {project.name}</a>}{"appStoreUrl" in project && <a className="article-link" href={project.appStoreUrl} target="_blank" rel="noopener noreferrer">Download on the App Store</a>}</div></header>
         {"screens" in project ? (
           <figure className="article-figure">
             <div className="app-screens">
@@ -52,7 +52,7 @@ export default async function ProjectPage({ params }: Props) {
         </div>
       </article>
       <aside className="article-related" aria-labelledby="related-heading"><h2 id="related-heading">Writing</h2><Link className="plain-entry" href="/ai-workflow">My agentic engineering system</Link></aside>
-      <footer className="article-footer"><Link href="/">All projects</Link><Link href={`/work/${nextProject.slug}`}>{nextProject.name} <span aria-hidden="true">→</span></Link></footer>
+      <footer className="article-footer"><Link href="/">All projects</Link><Link href={`/work/${nextProject.slug}`}>{nextProject.name}</Link></footer>
     </main>
   );
 }
