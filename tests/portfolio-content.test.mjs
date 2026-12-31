@@ -51,7 +51,7 @@ test("system page documents operating loops, infrastructure, and control", async
   for (const node of [
     "Intent",
     "Vault Memory",
-    "Orchestrator",
+    "Main Agent",
     "Agents",
     "Skills",
     "Tools + APIs",
@@ -83,11 +83,27 @@ test("system page documents operating loops, infrastructure, and control", async
   assert.match(source, /Stylefinden/);
   assert.match(source, /production decision/);
   assert.match(source, /Context before action/);
-  assert.match(source, /Specialized work/);
+  assert.match(source, /One agent, start to finish/);
+  assert.doesNotMatch(source, /Specialized roles plan|Agents bring roles such as planning/);
   assert.match(source, /Evidence before release/);
   assert.doesNotMatch(source, /PracticeExplorer/);
   assert.match(source, />\s*Connected Infrastructure\s*</);
   assert.match(source, />\s*Control Model\s*</);
+});
+
+test("system page credits the sources it draws on", async () => {
+  const source = await read("src/app/ai-workflow/page.tsx");
+
+  assert.match(source, />\s*Sources and influences\s*</);
+  for (const url of [
+    "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+    "https://cognition.com/blog/multi-agents-working",
+    "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine",
+    "https://github.com/obra/superpowers",
+  ]) {
+    assert.ok(source.includes(url), `missing source: ${url}`);
+  }
 });
 
 test("metadata reflects AI engineering and multi-agent development", async () => {

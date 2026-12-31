@@ -6,14 +6,14 @@ import WorkflowGraph from "./graph";
 export const metadata: Metadata = {
   title: "Agentic Engineering System",
   description:
-    "Explore Furkan Titiz's personal engineering system across web and iOS products: project memory, specialist agents, APIs, skills, and verification.",
+    "Explore Furkan Titiz's personal engineering system across web and iOS products: project memory, one main agent, skills, APIs, and verification.",
   alternates: {
     canonical: "https://www.furkantitiz.dev/ai-workflow",
   },
   openGraph: {
     title: "Agentic Engineering System | Furkan Titiz",
     description:
-      "Explore Furkan Titiz's personal engineering system across web and iOS products: project memory, specialist agents, APIs, skills, and verification.",
+      "Explore Furkan Titiz's personal engineering system across web and iOS products: project memory, one main agent, skills, APIs, and verification.",
     url: "https://www.furkantitiz.dev/ai-workflow",
     type: "website",
     images: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Agentic Engineering System | Furkan Titiz",
     description:
-      "Explore Furkan Titiz's personal engineering system across web and iOS products: project memory, specialist agents, APIs, skills, and verification.",
+      "Explore Furkan Titiz's personal engineering system across web and iOS products: project memory, one main agent, skills, APIs, and verification.",
     images: ["/opengraph-image"],
   },
 };
@@ -56,12 +56,12 @@ const graphNodes = [
   },
   {
     id: "orchestrator",
-    label: "Orchestrator",
+    label: "Main Agent",
     group: "agent",
     x: 71,
     y: 28,
     size: "lg",
-    description: "Routes scoped work through the right agents, skills, tools, and quality gates.",
+    description: "Takes a feature from plan to tested code, choosing the skills and tools it needs and calling a separate agent only when the work calls for one.",
   },
   {
     id: "agents",
@@ -70,7 +70,7 @@ const graphNodes = [
     x: 76,
     y: 57,
     size: "md",
-    description: "Specialized roles plan, implement, review, test, document, and operate selected workflows.",
+    description: "Separate agents handle research, independent review, self-contained parallel work, and specialist decisions such as database design.",
   },
   {
     id: "skills",
@@ -131,8 +131,8 @@ const satelliteNodes = [
 const meshLines = [
   ["intent", "orchestrator"],
   ["orchestrator", "agents"],
-  ["agents", "skills"],
-  ["agents", "tools"],
+  ["orchestrator", "skills"],
+  ["orchestrator", "tools"],
   ["skills", "tools"],
   ["agents", "verify"],
   ["tools", "verify"],
@@ -179,6 +179,44 @@ const infrastructure = [
   { name: "Google Analytics", responsibility: "Product and content measurement." },
 ] as const;
 
+const sources = [
+  {
+    name: "Andrej Karpathy",
+    title: "LLM Wiki",
+    url: "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    influence:
+      "The starting pattern for Brain: raw sources kept apart from maintained Markdown pages, an index to read first, and a log of changes.",
+  },
+  {
+    name: "Anthropic",
+    title: "Multi-agent systems: When to use them",
+    url: "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+    influence:
+      "The case for starting with one agent and adding others only for separate context, parallel work, or specialization.",
+  },
+  {
+    name: "Cognition",
+    title: "Multi-Agents: What’s Actually Working",
+    url: "https://cognition.com/blog/multi-agents-working",
+    influence:
+      "Keeping code changes in one thread, and giving the reviewer a clean context.",
+  },
+  {
+    name: "Lauren Tan",
+    title: "All Code Is Slop (Except Mine)",
+    url: "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine",
+    influence:
+      "Turning recurring mistakes into automated checks instead of longer instructions.",
+  },
+  {
+    name: "obra/superpowers",
+    title: "Open-source skills",
+    url: "https://github.com/obra/superpowers",
+    influence:
+      "The origin of several skills I adapted, including planning, plan execution, and code review.",
+  },
+] as const;
+
 export default function AiWorkflowPage() {
   return (
     <main className="portfolio-shell system-page workflow-article">
@@ -189,8 +227,8 @@ export default function AiWorkflowPage() {
         </h1>
         <p className="workflow-lead">
           A personal approach to building software with AI: project context,
-          specialist agents, reusable skills, and verification. I use it across
-          my projects; Stylefinden is one example of it in practice.
+          one main agent, reusable skills, and independent verification. I use
+          it across my projects; Stylefinden is one example of it in practice.
         </p>
         <p className="workflow-opening">
           I built this approach to keep decisions and constraints connected to
@@ -210,7 +248,7 @@ export default function AiWorkflowPage() {
         <h2 id="how-it-works-heading">How I work with the system</h2>
         <div className="system-principles">
           <div><h3>Context before action</h3><p>Each task starts with the relevant code, project constraints, and prior decisions. I keep context focused on the problem rather than loading everything. Useful findings return to project memory so the next session can build on them.</p></div>
-          <div><h3>Specialized work</h3><p>Work is scoped into manageable steps. Agents bring roles such as planning, implementation, and review; skills provide reusable methods for those roles. The combination depends on the task, with more scrutiny for changes that affect production.</p></div>
+          <div><h3>One agent, start to finish</h3><p>One main agent takes a feature from plan to tested code, using skills as reusable methods. I open a separate agent for research, independent review, self-contained parallel work, or a specialist decision. I used to split a feature across planning, interface, and coding roles. I dropped that because each handoff can lose the context behind earlier decisions.</p></div>
           <div><h3>Evidence before release</h3><p>A generated change is a candidate, not a finished result. Tests, builds, browser checks, and review help establish what works. Findings can send the task back for revision before I decide whether it is ready.</p></div>
         </div>
       </section>
@@ -286,8 +324,9 @@ export default function AiWorkflowPage() {
           <div>
             <div className="text-[13px] text-gray-800">Agents operate</div>
             <p className="mt-2 text-sm leading-relaxed text-gray-600">
-              Scoped planning, implementation, review, testing, documentation,
-              and selected content or service workflows.
+              One main agent plans, implements, tests, and documents scoped work.
+              Separate agents handle research, review, and selected content or
+              service workflows.
             </p>
           </div>
           <div>
@@ -323,6 +362,26 @@ export default function AiWorkflowPage() {
           my responsibility.
         </p>
         <div className="system-project-link"><Link href="/work/stylefinden" className="plain-entry">Stylefinden <span>A fashion discovery and editorial platform</span></Link></div>
+      </section>
+      <section aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Sources and influences</h2>
+        <p>
+          I adapted these ideas to my own projects. The authors are not involved
+          in this system.
+        </p>
+        <ul className="workflow-sources">
+          {sources.map((source) => (
+            <li key={source.url}>
+              <h3>
+                {source.name}:{" "}
+                <a href={source.url} target="_blank" rel="noopener noreferrer">
+                  {source.title}{"\u00a0"}<span aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p>{source.influence}</p>
+            </li>
+          ))}
+        </ul>
       </section>
       <footer className="article-footer"><Link href="/">All writing</Link><Link href="/work/stylefinden">Stylefinden <span aria-hidden="true">→</span></Link></footer>
     </main>
