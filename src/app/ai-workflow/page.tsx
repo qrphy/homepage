@@ -225,6 +225,9 @@ export default function AiWorkflowPage() {
         <h1>
           Agentic Engineering System
         </h1>
+        <p className="article-updated">
+          Updated <time dateTime="2026-12">December 2026</time>
+        </p>
         <p className="workflow-lead">
           A personal approach to building software with AI: project context,
           one main agent, reusable skills, and independent verification. I use

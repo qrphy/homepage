@@ -122,6 +122,14 @@ test("system page credits the sources it draws on", async () => {
   }
 });
 
+test("system page shows when it was last updated", async () => {
+  const page = await read("src/app/ai-workflow/page.tsx");
+  const sitemap = await read("src/app/sitemap.ts");
+
+  assert.match(page, /Updated <time dateTime="2026-12">December 2026<\/time>/);
+  assert.match(sitemap, /\/ai-workflow`,\s*lastModified: new Date\("2026-12-31/);
+});
+
 test("metadata reflects AI engineering and multi-agent development", async () => {
   const source = await read("src/app/layout.tsx");
 

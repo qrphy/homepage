@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${siteUrl}/ai-workflow`,
-      lastModified,
+      lastModified: new Date("2026-12-31T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
