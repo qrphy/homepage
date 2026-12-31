@@ -7,7 +7,7 @@ import { projects } from "@/content/projects";
 const siteUrl = "https://www.furkantitiz.dev";
 const personId = `${siteUrl}/#person`;
 const siteDescription =
-  "AI engineer building multi-agent systems for software development, with project memory, tool access, and code verification.";
+  "AI engineer building and shipping web and iOS apps with AI agents, project memory, reusable skills, and independent code verification.";
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -66,7 +66,7 @@ export default function Home() {
       <header className="personal-intro">
         <Image className="profile-avatar" src="/profile.jpg" alt="Furkan Titiz" width={64} height={64} priority />
         <h1>Furkan Titiz</h1>
-        <p>I’m an AI engineer building web and iOS apps with multi-agent development workflows.</p>
+        <p>I’m an AI engineer. I build and ship web and iOS apps with AI agents.</p>
         <nav className="personal-links" aria-label="Contact, profiles, and CV">
           <a href="mailto:furkan@furkantitiz.dev" aria-label="Email">
             <svg className="social-icon social-mail-icon" width="22" height="18" viewBox="0 0 28 24" aria-hidden="true">

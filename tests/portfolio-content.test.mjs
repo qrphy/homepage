@@ -91,6 +91,22 @@ test("system page documents operating loops, infrastructure, and control", async
   assert.match(source, />\s*Control Model\s*</);
 });
 
+test("Visual Plate shows real screens and describes the current app", async () => {
+  const source = await read("src/content/projects.ts");
+  const start = source.indexOf('slug: "visual-plate"');
+  const visualPlate = source.slice(start, source.indexOf('slug: "wakesay"'));
+
+  for (const feature of [/possible allergens/, /estimated nutrition/, /folders/, /iPhone Duo/]) {
+    assert.match(visualPlate, feature);
+  }
+  for (const name of ["scan", "results", "dish"]) {
+    assert.match(visualPlate, new RegExp(`/work/visual-plate-${name}\\.jpg`));
+    const image = await readFile(new URL(`../public/work/visual-plate-${name}.jpg`, import.meta.url));
+    assert.equal(image.readUInt16BE(0), 0xffd8);
+  }
+  assert.match(visualPlate, /https:\/\/visualplate\.app\/credits\//);
+});
+
 test("system page credits the sources it draws on", async () => {
   const source = await read("src/app/ai-workflow/page.tsx");
 
@@ -110,6 +126,7 @@ test("metadata reflects AI engineering and multi-agent development", async () =>
   const source = await read("src/app/layout.tsx");
 
   assert.match(source, /AI Engineer/);
-  assert.match(source, /Multi-Agent Development Workflows/);
+  assert.match(source, /AI Agents/);
+  assert.doesNotMatch(source, /multi-agent/i);
   assert.match(source, /Stylefinden/);
 });

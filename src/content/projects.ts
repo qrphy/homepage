@@ -14,7 +14,7 @@ export const projects = [
     stack: ["Next.js", "TypeScript", "Sanity", "Supabase", "Resend", "Vercel"],
     sections: [
       { title: "My work", text: "I built the platform from scratch and own the software development end to end: the application, CMS architecture, data systems, transactional email, analytics, and deployment." },
-      { title: "Behind the scenes", text: "Stylefinden is also the production environment for my agentic engineering system. Project memory, specialist agents, reusable skills, and verification support development and content operations. I retain responsibility for architecture and production decisions." },
+      { title: "Behind the scenes", text: "Stylefinden is also the production environment for my agentic engineering system. Project memory, reusable skills, separate review agents, and verification support development and content operations. I retain responsibility for architecture and production decisions." },
     ],
   },
   {
@@ -30,10 +30,16 @@ export const projects = [
     imageHeight: 1024,
     url: "https://visualplate.app",
     appStoreUrl: "https://apps.apple.com/app/id6825001762",
+    screens: [
+      { src: "/work/visual-plate-scan.jpg", alt: "Visual Plate camera screen framing a Japanese menu" },
+      { src: "/work/visual-plate-results.jpg", alt: "Visual Plate results listing five dishes from the menu with photos and short descriptions" },
+      { src: "/work/visual-plate-dish.jpg", alt: "Visual Plate dish page for oyakodon with typical ingredients and possible allergens" },
+    ],
+    photoCreditsUrl: "https://visualplate.app/credits/",
     stack: ["Figma", "SwiftUI", "Vision", "Supabase", "StoreKit", "AI dish matching"],
     sections: [
-      { title: "The app", text: "The app brings together scanning menus, exploring dish images and descriptions, and saving favorites in a personal library. A short onboarding introduces the app, while a profile brings together account settings, subscriptions, and character customization." },
-      { title: "Design and development", text: "I design and build the native iPhone app and its companion website. I used Figma to design the app screens and prototype animations, including the chef character’s expressions and the menu capture and scanning sequence. These prototypes guide the implementation in code. A warm chef character anchors the visual identity, with a light interface and small animations that make the scanning process easier to follow. The companion website introduces the app, which is now available on the App Store with in-app subscriptions." },
+      { title: "The app", text: "Take a photo of a menu and Visual Plate shows what the dishes look like, with a short explanation in plain English. Each dish page adds typical ingredients, possible allergens, and estimated nutrition where available. Opened dishes stay in a library, where they can be saved and sorted into folders. A story editor turns meal photos into something to share." },
+      { title: "Design and development", text: "I design and build the native iPhone app and its companion website. I used Figma to design the app screens and prototype animations, including the chef character’s expressions and the menu capture and scanning sequence. These prototypes guide the implementation in code. A warm chef character anchors the visual identity, with a light interface and small animations that make the scanning process easier to follow. Layouts adapt to different iPhone sizes, larger text, and both displays of iPhone Duo." },
     ],
   },
   {
@@ -84,7 +90,7 @@ export const engineeringNotes: Record<string, { title: string; text: string }[]>
   ],
   "visual-plate": [
     { title: "A translation is only part of the answer", text: "The scanning flow is designed around on-device menu text recognition and dish matching, with images and descriptions that help explain unfamiliar dishes." },
-    { title: "Keep uncertainty visible", text: "Dish identity, imagery, and information confidence are treated separately. The backend checks existing dish records before requesting AI output, while keeping access rights and usage limits on the server." },
+    { title: "Keep uncertainty visible", text: "Dish identity, imagery, and information confidence are treated separately. Allergens are shown as possible, and missing information is never presented as allergen-free. The backend checks existing dish records before requesting AI output, while keeping access rights and usage limits on the server." },
   ],
   "museum-of-my-mind": [
     { title: "Let the photographs lead", text: "A full-screen gallery keeps attention on the archive. Cloudinary delivery and connection-aware incremental loading support exploring imagery across devices." },

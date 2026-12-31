@@ -91,7 +91,9 @@ section[id] { scroll-margin-top: 24px; }
 .article-figure img { width: 100%; height: auto; }
 .article-figure figcaption { text-align: center; font-size: 12px; line-height: 1.8; color: #767676; margin-top: 16px; }
 .figure-wakesay img { width: 120px; margin: 56px auto; border-radius: 24px; }
-.figure-visual-plate img { width: 120px; margin: 56px auto; border-radius: 24px; }
+.app-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.app-screens img { border-radius: 14px; }
+.article-figure .inline-link { text-decoration: underline; text-underline-offset: 3px; }
 .article-body section + section { margin-top: 40px; }
 .article-body h2 { font-size: 18px; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
 .article-body p { font-size: 16px; line-height: 1.85; color: #595959; }
