@@ -34,7 +34,7 @@ export default function DesigningForUncertaintyPage() {
       <article>
         <header className="article-intro">
           <h1>{title}</h1>
-          <p className="article-updated"><time dateTime="2027-01">January 2027</time></p>
+          <p className="article-updated"><time dateTime="2026-12">December 2026</time></p>
           <p>How Visual Plate handles missing and uncertain information about food.</p>
         </header>
         <div className="article-body">

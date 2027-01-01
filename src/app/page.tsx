@@ -86,7 +86,10 @@ export default function Home() {
 
       <section className="personal-section" aria-labelledby="writing-heading">
         <h2 id="writing-heading">Writing</h2>
-        <ul className="personal-list writing-list"><li><Link href="/ai-workflow">My agentic engineering system</Link></li><li><Link href="/designing-for-uncertainty">Designing for what the model doesn’t know</Link></li></ul>
+        <ul className="personal-list writing-list">
+          <li><Link href="/designing-for-uncertainty">Designing for what the model doesn’t know</Link><time dateTime="2026-12">Dec 2026</time></li>
+          <li><Link href="/ai-workflow">My agentic engineering system</Link><time dateTime="2026-07">Jul 2026</time></li>
+        </ul>
       </section>
 
       <section className="personal-section" aria-labelledby="projects-heading">

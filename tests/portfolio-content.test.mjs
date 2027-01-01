@@ -146,6 +146,15 @@ test("uncertainty article is linked and keeps its allergen claims careful", asyn
   assert.doesNotMatch(article, /safe for (?:people|anyone|users)|allergy-safe/i);
 });
 
+test("homepage writing shows dates with the newest article first", async () => {
+  const home = await read("src/app/page.tsx");
+  const article = await read("src/app/designing-for-uncertainty/page.tsx");
+
+  const dates = [...home.matchAll(/<\/Link><time dateTime="(\d{4}-\d{2})">/g)].map((match) => match[1]);
+  assert.deepEqual(dates, ["2026-12", "2026-07"]);
+  assert.match(article, /<time dateTime="2026-12">December 2026<\/time>/);
+});
+
 test("links carry no arrow icons", async () => {
   for (const file of [
     "src/app/page.tsx",

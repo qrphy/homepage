@@ -78,6 +78,8 @@ section[id] { scroll-margin-top: 24px; }
 .personal-list li + li { margin-top: 10px; }
 .personal-list a { display: inline; font-size: 17px; font-weight: 500; line-height: 1.6; letter-spacing: 0; color: #202020; }
 .personal-list a:hover .project-index-name, .writing-list a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.writing-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; }
+.writing-list time { flex-shrink: 0; font-size: 14px; color: var(--color-muted); }
 .personal-list.project-index { margin: -10px 0; }
 .personal-list.project-index li + li { margin-top: 0; }
 .personal-list.project-index a { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 12px; padding: 10px 0; transition: color 160ms ease, opacity 160ms ease; }
@@ -194,6 +196,7 @@ section[id] { scroll-margin-top: 24px; }
   .article-footer { flex-wrap: wrap; }
   .personal-home { padding-top: 64px; padding-bottom: 72px; }
   .personal-list a { font-size: 16px; }
+  .writing-list li { flex-direction: column; gap: 0; }
   .portfolio-shell { padding-top: 64px; }
   .portfolio-shell > section { margin-top: 48px; }
 }
