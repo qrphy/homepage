@@ -4,7 +4,7 @@ export const projects = [
     name: "Stylefinden",
     icon: "/work/stylefinden-icon.png",
     status: "Live",
-    summary: "A live fashion discovery platform for the US, Germany, and the UK.",
+    summary: "Co-founder and lead developer. Fashion discovery in the US, Germany, and the UK.",
     description: "A fashion discovery and editorial platform that brings together outfits, hairstyles, body-shape guides, and style inspiration.",
     role: "Co-Founder & Lead Developer",
     image: "/work/stylefinden-home.png",
