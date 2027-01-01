@@ -139,6 +139,26 @@ test("links carry no arrow icons", async () => {
   }
 });
 
+test("homepage projects show their real icons and dim while another is hovered", async () => {
+  const projects = await read("src/content/projects.ts");
+  const page = await read("src/app/page.tsx");
+  const styles = await read("src/app/globals.css");
+
+  const icons = [...projects.matchAll(/^    icon: (.+),$/gm)].map((match) => match[1]);
+  assert.deepEqual(icons, [
+    '"/work/stylefinden-icon.png"',
+    '"/work/visualplate-chef.png"',
+    '"/work/wakesay-icon.png"',
+    "null",
+  ]);
+  for (const icon of icons.filter((value) => value !== "null")) {
+    const image = await readFile(new URL(`../public${JSON.parse(icon)}`, import.meta.url));
+    assert.equal(image.subarray(1, 4).toString(), "PNG");
+  }
+  assert.match(page, /className="project-index-icon" src=\{project\.icon\} alt=""/);
+  assert.match(styles, /@media \(hover: hover\) \{\s*\.project-index:has\(a:hover\) a:not\(:hover\) \{ opacity: /);
+});
+
 test("system page shows when it was last updated", async () => {
   const page = await read("src/app/ai-workflow/page.tsx");
   const sitemap = await read("src/app/sitemap.ts");

@@ -2,6 +2,7 @@ export const projects = [
   {
     slug: "stylefinden",
     name: "Stylefinden",
+    icon: "/work/stylefinden-icon.png",
     status: "Live",
     summary: "A live fashion discovery platform for the US, Germany, and the UK.",
     description: "A fashion discovery and editorial platform that brings together outfits, hairstyles, body-shape guides, and style inspiration.",
@@ -20,6 +21,7 @@ export const projects = [
   {
     slug: "visual-plate",
     name: "Visual Plate",
+    icon: "/work/visualplate-chef.png",
     status: "Live on the App Store",
     summary: "Scan unfamiliar menus with Visual Plate, live on the App Store.",
     description: "An AI-assisted iPhone app, available on the App Store, for travelers to scan unfamiliar menus, recognize dishes, and understand what they are about to order.",
@@ -45,6 +47,7 @@ export const projects = [
   {
     slug: "wakesay",
     name: "WakeSay",
+    icon: "/work/wakesay-icon.png",
     status: "In development",
     summary: "Shared alarms and routines for couples, in development.",
     description: "An iPhone app in development for couples to share morning and bedtime routines, exchange real voice recordings, and build habits together.",
@@ -63,6 +66,7 @@ export const projects = [
   {
     slug: "museum-of-my-mind",
     name: "Museum of My Mind",
+    icon: null,
     status: "Live",
     summary: "Photographs, memories, and visual fragments.",
     description: "A personal image archive for photographs and visual fragments, designed around gallery layouts and optimized image delivery.",

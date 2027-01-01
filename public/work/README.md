@@ -3,6 +3,7 @@
 - `stylefinden-home.png`: captured from https://stylefinden.com on 2026-10-03, with the cookie banner dismissed using Necessary Only.
 - `museum.png`: captured from https://museumofmymind.com on 2026-10-03.
 - `wakesay-icon.png`: existing `WakeSayAI/Resources/Colors.xcassets/AppIcon.appiconset/AppIcon.png` application icon. It is not presented as an application screenshot.
+- `stylefinden-icon.png`: existing `stylefinden/public/stylefinden-favicon.png` brand mark, resized to 256px for the homepage list.
 - `visualplate.png`: existing `VisualPlateApp/AppIcon1024.png` project icon. It is not presented as an application screenshot.
 
 - `visual-plate-scan.jpg`, `visual-plate-results.jpg`, `visual-plate-dish.jpg`: the first three iPhone screenshots of the App Store listing (checked against the live listing on 2026-12-31), resized to 720px. Dish photos are credited at https://visualplate.app/credits/.

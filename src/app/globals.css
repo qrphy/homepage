@@ -73,6 +73,17 @@ section[id] { scroll-margin-top: 24px; }
 .personal-list li + li { margin-top: 10px; }
 .personal-list a { display: inline; font-size: 20px; font-weight: 500; line-height: 1.65; letter-spacing: 0; color: #202020; }
 .personal-list a:hover .project-index-name, .writing-list a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.personal-list.project-index { margin: -5px 0; }
+.personal-list.project-index li + li { margin-top: 0; }
+.personal-list.project-index a { display: grid; grid-template-columns: 24px minmax(0, 1fr); column-gap: 12px; padding: 5px 0; transition: color 160ms ease, opacity 160ms ease; }
+.project-index-icon { width: 24px; height: 24px; margin-top: calc((1.65em - 24px) / 2); border-radius: 6px; outline: 1px solid rgb(128 128 128 / .3); outline-offset: -1px; }
+.project-index-text { grid-column: 2; }
+@media (hover: hover) {
+  .project-index:has(a:hover) a:not(:hover) { opacity: .55; }
+}
+@media (min-width: 768px) {
+  .personal-list.project-index { margin-left: -36px; }
+}
 .project-index-description { color: #767676; transition: color 160ms ease; }
 .project-index a:hover .project-index-description { color: #595959; }
 
