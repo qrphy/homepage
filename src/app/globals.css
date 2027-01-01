@@ -53,7 +53,7 @@ section[id] { scroll-margin-top: 24px; }
 .system-principles { display: grid; gap: 24px; max-width: 560px; }
 .system-principles h3 { font-size: 14px; font-weight: 500; margin-bottom: 8px; }
 .system-principles p { font-size: 14px; color: #626262; line-height: 1.8; }
-.profile-avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; margin-bottom: 44px; }
+.profile-avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; margin-bottom: 32px; }
 .personal-intro h1 { font-size: 24px; font-weight: 600; line-height: 32px; letter-spacing: -.02em; margin-bottom: 16px; }
 .personal-intro > p { font-size: 17px; font-weight: 500; line-height: 1.6; text-wrap: balance; color: #595959; }
 .personal-intro > p a { text-decoration: none; transition: color 160ms ease; }
@@ -67,8 +67,8 @@ section[id] { scroll-margin-top: 24px; }
 .social-brand-icon { opacity: .65; transition: opacity 160ms ease; }
 .personal-links a:hover .social-brand-icon { opacity: 1; }
 .personal-links a:hover { color: #171717; }
-.personal-home > .personal-section { margin-top: 64px; }
-.personal-section h2 { font-size: 14px; line-height: 26px; font-weight: 400; color: #767676; margin-bottom: 20px; }
+.personal-home > .personal-section { margin-top: 48px; }
+.personal-section h2 { font-size: 14px; line-height: 26px; font-weight: 400; color: #767676; margin-bottom: 12px; }
 .personal-list { list-style: none; }
 .personal-list li + li { margin-top: 10px; }
 .personal-list a { display: inline; font-size: 17px; font-weight: 500; line-height: 1.6; letter-spacing: 0; color: #202020; }
@@ -184,8 +184,6 @@ section[id] { scroll-margin-top: 24px; }
   .personal-home { padding-top: 64px; padding-bottom: 72px; }
   .personal-intro > p { font-size: 16px; }
   .personal-list a { font-size: 16px; }
-  .personal-home > .personal-section { margin-top: 48px; }
-  .profile-avatar { margin-bottom: 32px; }
   .personal-links { margin-top: 16px; }
   .portfolio-shell { padding-top: 64px; }
   .portfolio-shell > section { margin-top: 48px; }
