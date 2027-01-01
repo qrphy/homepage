@@ -7,7 +7,7 @@ import { projects } from "@/content/projects";
 const siteUrl = "https://www.furkantitiz.dev";
 const personId = `${siteUrl}/#person`;
 const siteDescription =
-  "AI engineer building and shipping web and iOS apps with AI agents, project memory, reusable skills, and independent code verification.";
+  "AI engineer designing agentic systems and using them to ship web and iOS apps, with project memory, reusable skills, and independent code verification.";
 
 const structuredData = {
   "@context": "https://schema.org",

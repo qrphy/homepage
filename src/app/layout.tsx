@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Furkan Titiz",
   },
   description:
-    "AI engineer building and shipping web and iOS apps with AI agents, project memory, reusable skills, and independent code verification.",
+    "AI engineer designing agentic systems and using them to ship web and iOS apps, with project memory, reusable skills, and independent code verification.",
   keywords: [
     "Furkan Titiz",
     "AI Engineer",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Furkan Titiz",
     description:
-      "AI engineer building and shipping web and iOS apps with AI agents, project memory, reusable skills, and independent code verification.",
+      "AI engineer designing agentic systems and using them to ship web and iOS apps, with project memory, reusable skills, and independent code verification.",
     url: "https://www.furkantitiz.dev",
     siteName: "Furkan Titiz",
     locale: "en_US",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Furkan Titiz",
     description:
-      "AI engineer building and shipping web and iOS apps with AI agents, project memory, reusable skills, and independent code verification.",
+      "AI engineer designing agentic systems and using them to ship web and iOS apps, with project memory, reusable skills, and independent code verification.",
     images: ["/opengraph-image"],
   },
   manifest: "/site.webmanifest?v=20261003-2",
