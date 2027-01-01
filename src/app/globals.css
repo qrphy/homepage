@@ -58,7 +58,7 @@ section[id] { scroll-margin-top: 24px; }
 .personal-intro > p { font-size: 17px; font-weight: 500; line-height: 1.6; text-wrap: balance; color: #595959; }
 .personal-intro > p a { text-decoration: none; transition: color 160ms ease; }
 .personal-intro > p a:hover { color: #171717; text-decoration: underline; }
-.personal-links { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 42px; color: #767676; font-size: 14px; }
+.personal-links { display: flex; flex-wrap: wrap; gap: 4px; margin: 24px 0 0 -11px; color: #767676; font-size: 14px; }
 .personal-links a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; transition: color 160ms ease; }
 .social-icon { width: 18px; height: 18px; flex-shrink: 0; object-fit: fill; }
 .social-mail-icon { width: 22px; }
@@ -73,18 +73,16 @@ section[id] { scroll-margin-top: 24px; }
 .personal-list li + li { margin-top: 10px; }
 .personal-list a { display: inline; font-size: 17px; font-weight: 500; line-height: 1.6; letter-spacing: 0; color: #202020; }
 .personal-list a:hover .project-index-name, .writing-list a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.personal-list.project-index { margin: -5px 0; }
+.personal-list.project-index { margin: -10px 0; }
 .personal-list.project-index li + li { margin-top: 0; }
-.personal-list.project-index a { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 12px; padding: 5px 0; transition: color 160ms ease, opacity 160ms ease; }
+.personal-list.project-index a { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 12px; padding: 10px 0; transition: color 160ms ease, opacity 160ms ease; }
 .project-index-icon { width: 22px; height: 22px; margin-top: calc((1.6em - 22px) / 2); border-radius: 6px; outline: 1px solid rgb(128 128 128 / .3); outline-offset: -1px; }
 .project-index-text { grid-column: 2; text-wrap: pretty; }
 @media (hover: hover) {
   .project-index:has(a:hover) a:not(:hover) { opacity: .55; }
 }
-@media (min-width: 768px) {
-  .personal-list.project-index { margin-left: -34px; }
-}
-.project-index-description { font-weight: 400; color: #767676; transition: color 160ms ease; }
+.project-index-name, .project-index-description { display: block; }
+.project-index-description { font-size: 15px; font-weight: 400; color: #767676; transition: color 160ms ease; }
 .project-index a:hover .project-index-description { color: #595959; }
 
 .project-article { padding-top: 72px; padding-bottom: 80px; }
@@ -188,7 +186,7 @@ section[id] { scroll-margin-top: 24px; }
   .personal-list a { font-size: 16px; }
   .personal-home > .personal-section { margin-top: 48px; }
   .profile-avatar { margin-bottom: 32px; }
-  .personal-links { margin-top: 28px; }
+  .personal-links { margin-top: 16px; }
   .portfolio-shell { padding-top: 64px; }
   .portfolio-shell > section { margin-top: 48px; }
 }
