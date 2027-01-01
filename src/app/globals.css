@@ -58,12 +58,12 @@ section[id] { scroll-margin-top: 24px; }
 .personal-intro > p { font-size: 17px; font-weight: 500; line-height: 1.6; text-wrap: balance; color: #595959; }
 .personal-intro > p a { text-decoration: none; transition: color 160ms ease; }
 .personal-intro > p a:hover { color: #171717; text-decoration: underline; }
-.personal-links { display: flex; flex-wrap: wrap; gap: 4px; margin: 24px 0 0 -11px; color: #767676; font-size: 14px; }
+.personal-links { display: flex; flex-wrap: wrap; margin: 24px 0 0 -12.5px; color: #767676; font-size: 14px; }
 .personal-links a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; transition: color 160ms ease; }
-.social-icon { width: 18px; height: 18px; flex-shrink: 0; object-fit: fill; }
-.social-mail-icon { width: 22px; }
+.social-icon { width: 16px; height: 16px; flex-shrink: 0; object-fit: fill; }
+.social-mail-icon { width: 19px; }
 .linkedin-icon { display: block; overflow: hidden; }
-.linkedin-icon img { display: block; width: auto; max-width: none; height: 18px; }
+.linkedin-icon img { display: block; width: auto; max-width: none; height: 16px; }
 .social-brand-icon { opacity: .65; transition: opacity 160ms ease; }
 .personal-links a:hover .social-brand-icon { opacity: 1; }
 .personal-links a:hover { color: #171717; }

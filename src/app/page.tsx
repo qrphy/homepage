@@ -69,13 +69,13 @@ export default function Home() {
         <p>I’m an AI engineer. I design agentic systems and use them to ship web and iOS apps.</p>
         <nav className="personal-links" aria-label="Contact, profiles, and CV">
           <a href="mailto:furkan@furkantitiz.dev" aria-label="Email">
-            <svg className="social-icon social-mail-icon" width="22" height="18" viewBox="0 0 28 24" aria-hidden="true">
+            <svg className="social-icon social-mail-icon" width="19" height="16" viewBox="0 0 28 24" aria-hidden="true">
               <defs><mask id="email-logo-mask"><rect y="1" width="28" height="22" rx="3" fill="white" /><path d="m3 6 11 8 11-8" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></mask></defs>
               <rect width="28" height="24" fill="currentColor" mask="url(#email-logo-mask)" />
             </svg>
           </a>
           <a href="https://github.com/qrphy" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <Image className="social-icon social-brand-icon" src="/social/github.svg" alt="" width={18} height={18} />
+            <Image className="social-icon social-brand-icon" src="/social/github.svg" alt="" width={16} height={16} />
           </a>
           <a href="https://www.linkedin.com/in/furkan-titiz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <span className="social-icon linkedin-icon" aria-hidden="true"><Image className="social-brand-icon" src="/social/linkedin.png" alt="" width={840} height={779} /></span>
