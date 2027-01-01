@@ -54,8 +54,8 @@ section[id] { scroll-margin-top: 24px; }
 .system-principles h3 { font-size: 14px; font-weight: 500; margin-bottom: 8px; }
 .system-principles p { font-size: 14px; color: #626262; line-height: 1.8; }
 .profile-avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; margin-bottom: 44px; }
-.personal-intro h1 { font-size: 24px; font-weight: 600; line-height: 32px; letter-spacing: 0; margin-bottom: 16px; }
-.personal-intro > p { font-size: 24px; font-weight: 600; line-height: 1.45; color: #595959; }
+.personal-intro h1 { font-size: 24px; font-weight: 600; line-height: 32px; letter-spacing: -.02em; margin-bottom: 16px; }
+.personal-intro > p { font-size: 20px; font-weight: 500; line-height: 1.6; text-wrap: balance; color: #595959; }
 .personal-intro > p a { text-decoration: none; transition: color 160ms ease; }
 .personal-intro > p a:hover { color: #171717; text-decoration: underline; }
 .personal-links { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 42px; color: #767676; font-size: 14px; }
@@ -84,7 +84,7 @@ section[id] { scroll-margin-top: 24px; }
 @media (min-width: 768px) {
   .personal-list.project-index { margin-left: -36px; }
 }
-.project-index-description { color: #767676; transition: color 160ms ease; }
+.project-index-description { font-weight: 400; color: #767676; transition: color 160ms ease; }
 .project-index a:hover .project-index-description { color: #595959; }
 
 .project-article { padding-top: 72px; padding-bottom: 80px; }
@@ -144,7 +144,7 @@ section[id] { scroll-margin-top: 24px; }
 .workflow-article [aria-live="polite"] p { font-size: 14px; line-height: 1.8; color: #767676; }
 .workflow-article [aria-live="polite"] > div { font-size: 14px; }
 .not-found-link { margin-top: 40px; }
-.personal-intro h1, .article-intro h1 { color: var(--color-ink); letter-spacing: 0; }
+.personal-intro h1, .article-intro h1 { color: var(--color-ink); }
 .personal-intro > p, .article-intro > p, .article-body p, .workflow-article section p { color: var(--color-body); }
 .personal-section h2, .article-related h2, .article-footer, .article-meta, .personal-links { color: var(--color-muted); }
 .plain-entry, .personal-list a { transition: color 160ms ease; }
@@ -184,7 +184,7 @@ section[id] { scroll-margin-top: 24px; }
   .article-intro > p { font-size: 18px; }
   .article-footer { flex-wrap: wrap; }
   .personal-home { padding-top: 64px; padding-bottom: 72px; }
-  .personal-intro > p { font-size: 21px; }
+  .personal-intro > p { font-size: 18px; }
   .personal-list a { font-size: 18px; line-height: 1.65; }
   .personal-home > .personal-section { margin-top: 48px; }
   .profile-avatar { margin-bottom: 32px; }
