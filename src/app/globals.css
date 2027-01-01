@@ -48,7 +48,7 @@ button, summary { -webkit-tap-highlight-color: transparent; }
 .system-page svg [role="button"]:focus-visible circle { stroke: #424242; stroke-width: .6; }
 section[id] { scroll-margin-top: 24px; }
 
-.personal-home { padding: 144px 0 112px; }
+.personal-home { padding: 112px 0; }
 .system-explanation > h2 { font-size: 16px; font-weight: 500; margin-bottom: 24px; }
 .system-principles { display: grid; gap: 24px; max-width: 560px; }
 .system-principles h3 { font-size: 14px; font-weight: 500; margin-bottom: 8px; }
@@ -58,7 +58,7 @@ section[id] { scroll-margin-top: 24px; }
 .personal-intro > p { font-size: 17px; font-weight: 500; line-height: 1.6; text-wrap: balance; color: #595959; }
 .personal-intro > p a { text-decoration: none; transition: color 160ms ease; }
 .personal-intro > p a:hover { color: #171717; text-decoration: underline; }
-.personal-links { display: flex; flex-wrap: wrap; margin: 24px 0 0 -12.5px; color: #767676; font-size: 14px; }
+.personal-links { display: flex; flex-wrap: wrap; margin: 12px 0 -12px -12.5px; color: #767676; font-size: 14px; }
 .personal-links a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; transition: color 160ms ease; }
 .social-icon { width: 16px; height: 16px; flex-shrink: 0; object-fit: fill; }
 .social-mail-icon { width: 19px; }
@@ -184,7 +184,6 @@ section[id] { scroll-margin-top: 24px; }
   .personal-home { padding-top: 64px; padding-bottom: 72px; }
   .personal-intro > p { font-size: 16px; }
   .personal-list a { font-size: 16px; }
-  .personal-links { margin-top: 16px; }
   .portfolio-shell { padding-top: 64px; }
   .portfolio-shell > section { margin-top: 48px; }
 }
