@@ -95,7 +95,7 @@ export default function Home() {
           {projects.map((project) => (
             <li key={project.slug}>
               <Link href={`/work/${project.slug}`}>
-                {project.icon && <Image className="project-index-icon" src={project.icon} alt="" width={24} height={24} />}
+                <Image className="project-index-icon" src={project.icon} alt="" width={24} height={24} />
                 <span className="project-index-text"><span className="project-index-name">{project.name}</span>{" "}<span className="project-index-description">{project.summary}</span></span>
               </Link>
             </li>

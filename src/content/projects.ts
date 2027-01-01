@@ -66,7 +66,7 @@ export const projects = [
   {
     slug: "museum-of-my-mind",
     name: "Museum of My Mind",
-    icon: null,
+    icon: "/work/museum-icon.png",
     status: "Live",
     summary: "Photographs, memories, and visual fragments.",
     description: "A personal image archive for photographs and visual fragments, designed around gallery layouts and optimized image delivery.",

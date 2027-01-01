@@ -149,9 +149,9 @@ test("homepage projects show their real icons and dim while another is hovered",
     '"/work/stylefinden-icon.png"',
     '"/work/visualplate-chef.png"',
     '"/work/wakesay-icon.png"',
-    "null",
+    '"/work/museum-icon.png"',
   ]);
-  for (const icon of icons.filter((value) => value !== "null")) {
+  for (const icon of icons) {
     const image = await readFile(new URL(`../public${JSON.parse(icon)}`, import.meta.url));
     assert.equal(image.subarray(1, 4).toString(), "PNG");
   }
