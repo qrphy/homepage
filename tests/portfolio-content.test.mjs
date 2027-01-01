@@ -129,10 +129,28 @@ test("graph text follows the light and dark theme colors", async () => {
   assert.match(graph, /className="graph-detail-title /);
 });
 
+test("uncertainty article is linked and keeps its allergen claims careful", async () => {
+  const article = await read("src/app/designing-for-uncertainty/page.tsx");
+  const home = await read("src/app/page.tsx");
+  const project = await read("src/app/work/[slug]/page.tsx");
+  const sitemap = await read("src/app/sitemap.ts");
+
+  const link = /href="\/designing-for-uncertainty">Designing for what the model doesn’t know/;
+  assert.match(home, link);
+  assert.match(project, link);
+  assert.match(sitemap, /\/designing-for-uncertainty`/);
+
+  assert.match(article, /Allergen information not available/);
+  assert.match(article, /cross-contact is unknown/);
+  assert.match(article, /What is still unsolved/);
+  assert.doesNotMatch(article, /safe for (?:people|anyone|users)|allergy-safe/i);
+});
+
 test("links carry no arrow icons", async () => {
   for (const file of [
     "src/app/page.tsx",
     "src/app/ai-workflow/page.tsx",
+    "src/app/designing-for-uncertainty/page.tsx",
     "src/app/work/[slug]/page.tsx",
   ]) {
     assert.doesNotMatch(await read(file), /[\u2190-\u21ff]/, `arrow in ${file}`);

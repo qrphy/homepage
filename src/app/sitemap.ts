@@ -18,6 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${siteUrl}/designing-for-uncertainty`,
+      lastModified: new Date("2027-01-01T00:00:00.000Z"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     ...projects.map(({ slug }) => ({
       url: `${siteUrl}/work/${slug}`,
       lastModified,

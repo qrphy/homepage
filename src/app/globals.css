@@ -106,12 +106,18 @@ section[id] { scroll-margin-top: 24px; }
 .article-figure img { width: 100%; height: auto; }
 .article-figure figcaption { text-align: center; font-size: 12px; line-height: 1.8; color: #767676; margin-top: 16px; }
 .figure-wakesay img { width: 120px; margin: 56px auto; border-radius: 24px; }
+.figure-dish-allergens img { aspect-ratio: 720 / 445; object-fit: cover; object-position: bottom; border-radius: 14px; }
 .app-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .app-screens img { border-radius: 14px; }
 .article-figure .inline-link { text-decoration: underline; text-underline-offset: 3px; }
 .article-body section + section { margin-top: 40px; }
 .article-body h2 { font-size: 17px; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
 .article-body p { font-size: 16px; line-height: 1.7; color: #595959; }
+.article-body p + p, .article-figure + p { margin-top: 16px; }
+.article-body p a { text-decoration: underline; text-decoration-color: var(--color-muted); text-underline-offset: 4px; }
+.article-body p a:hover { text-decoration-color: currentColor; }
+.article-intro + .article-body { margin-top: 40px; }
+.article-body .article-figure { margin: 32px 0; }
 .article-decisions { display: grid; gap: 24px; }
 .article-decisions h3 { font-size: 16px; font-weight: 500; line-height: 1.6; margin-bottom: 8px; }
 .article-related { margin-top: 56px; }

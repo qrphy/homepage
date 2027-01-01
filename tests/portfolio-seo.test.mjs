@@ -51,6 +51,21 @@ test("workflow page owns its route metadata and social preview", async () => {
   );
 });
 
+test("uncertainty article owns its route metadata and social preview", async () => {
+  const source = await read("src/app/designing-for-uncertainty/page.tsx");
+
+  assert.match(source, /const url = "https:\/\/www\.furkantitiz\.dev\/designing-for-uncertainty"/);
+  assert.match(source, /canonical: url/);
+  assert.match(source, /openGraph:\s*\{/);
+  assert.match(source, /twitter:\s*\{/);
+
+  const description = source.match(/const description =\s*"([^"]+)"/)?.[1] ?? "";
+  assert.ok(
+    description.length >= 120 && description.length <= 160,
+    `article description length: ${description.length}`,
+  );
+});
+
 test("technical SEO endpoint and structured-data modules exist", async () => {
   await exists("src/app/robots.ts");
   await exists("src/app/sitemap.ts");

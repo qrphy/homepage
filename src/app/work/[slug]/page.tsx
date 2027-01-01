@@ -51,7 +51,7 @@ export default async function ProjectPage({ params }: Props) {
           <section><h2>Built with</h2><p>{project.stack.join(" · ")}</p></section>
         </div>
       </article>
-      <aside className="article-related" aria-labelledby="related-heading"><h2 id="related-heading">Writing</h2><Link className="plain-entry" href="/ai-workflow">My agentic engineering system</Link></aside>
+      <aside className="article-related" aria-labelledby="related-heading"><h2 id="related-heading">Writing</h2>{project.slug === "visual-plate" ? <Link className="plain-entry" href="/designing-for-uncertainty">Designing for what the model doesn’t know</Link> : <Link className="plain-entry" href="/ai-workflow">My agentic engineering system</Link>}</aside>
       <footer className="article-footer"><Link href="/">All projects</Link><Link href={`/work/${nextProject.slug}`}>{nextProject.name}</Link></footer>
     </main>
   );
