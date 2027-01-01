@@ -57,6 +57,11 @@ section[id] { scroll-margin-top: 24px; }
 .personal-intro h1 { font-size: 24px; font-weight: 600; line-height: 32px; letter-spacing: -.02em; margin-bottom: 16px; }
 .personal-intro { container-type: inline-size; }
 .personal-intro > p { font-size: 16px; font-weight: 500; line-height: 1.6; text-wrap: balance; color: #595959; }
+/* On phones, keep the second half together so the line breaks before "and". */
+@container (min-width: 308px) {
+  .personal-intro > p { font-size: clamp(14.5px, calc(100cqi / 21.1), 16px); text-wrap: wrap; }
+  .personal-intro-tail { display: inline-block; }
+}
 /* The intro is about 36em wide: scale it from 15px to 17px so it stays on one line. */
 @container (min-width: 542px) {
   .personal-intro > p { font-size: clamp(15px, calc(100cqi / 36.1), 17px); }
