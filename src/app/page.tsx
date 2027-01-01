@@ -66,7 +66,7 @@ export default function Home() {
       <header className="personal-intro">
         <Image className="profile-avatar" src="/profile.jpg" alt="Furkan Titiz" width={64} height={64} priority />
         <h1>Furkan Titiz</h1>
-        <p>I’m an AI engineer. I design agentic systems and use them to ship web and iOS apps.</p>
+        <p>I’m an AI engineer. <span className="personal-intro-line">I design agentic systems and use them to ship web and iOS apps.</span></p>
         <nav className="personal-links" aria-label="Contact, profiles, and CV">
           <a href="mailto:furkan@furkantitiz.dev" aria-label="Email">
             <svg className="social-icon social-mail-icon" width="19" height="16" viewBox="0 0 28 24" aria-hidden="true">
