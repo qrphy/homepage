@@ -52,13 +52,13 @@ export default function DesigningForUncertaintyPage() {
 
           <section>
             <h2>An empty list is not a safe list</h2>
-            <p>Sometimes there is no allergen information for a dish. The easy mistake is to show an empty section, because a hungry person reads that as “nothing to worry about.”</p>
-            <p>In Visual Plate, an empty list means no data. The dish page says “Allergen information not available.” When allergens are listed, they appear under “Possible allergens,” with a note that they are based on typical ingredients and that recipes vary.</p>
+            <p>Sometimes there is no allergen information for a dish. The easy mistake is to show an empty section, because a hungry person reads that as “nothing to worry about”.</p>
+            <p>In Visual Plate, an empty list means no data. The dish page says “Allergen information not available”. When allergens are listed, they appear under “Possible allergens”, with a note that they are based on typical ingredients and that recipes vary.</p>
             <figure className="article-figure figure-dish-allergens">
               <Image src="/work/visual-plate-dish.jpg" alt="Visual Plate dish page for oyakodon, listing gluten, eggs, fish, and soy under Possible allergens, with the note “Based on typical ingredients. Recipes vary.”" width={720} height={1565} sizes="(max-width: 700px) 90vw, 640px" />
               <figcaption>Detail from an App Store screenshot · <a className="inline-link" href="https://visualplate.app/credits/" target="_blank" rel="noopener noreferrer">Dish photo credits</a></figcaption>
             </figure>
-            <p>I also wrote a test for the wording. It fails if the app’s allergen text ever includes “safe,” “allergen-free,” or “contains no.” I won’t remember this rule every time I edit a sentence. The test will.</p>
+            <p>I also wrote a test for the wording. It fails if the app’s allergen text ever calls a dish safe or free of allergens. I won’t remember this rule every time I edit a sentence. The test will.</p>
           </section>
 
           <section>
