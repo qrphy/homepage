@@ -77,7 +77,7 @@ section[id] { scroll-margin-top: 24px; }
 .personal-list.project-index li + li { margin-top: 0; }
 .personal-list.project-index a { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 12px; padding: 5px 0; transition: color 160ms ease, opacity 160ms ease; }
 .project-index-icon { width: 22px; height: 22px; margin-top: calc((1.6em - 22px) / 2); border-radius: 6px; outline: 1px solid rgb(128 128 128 / .3); outline-offset: -1px; }
-.project-index-text { grid-column: 2; }
+.project-index-text { grid-column: 2; text-wrap: pretty; }
 @media (hover: hover) {
   .project-index:has(a:hover) a:not(:hover) { opacity: .55; }
 }
@@ -92,8 +92,8 @@ section[id] { scroll-margin-top: 24px; }
 .article-back img { border-radius: 50%; }
 .article-back a:hover, .article-footer a:hover { color: #202020; }
 .article-intro { margin-top: 48px; }
-.article-intro h1 { font-size: 24px; font-weight: 600; line-height: 32px; margin-bottom: 16px; }
-.article-intro > p { font-size: 20px; line-height: 1.6; font-weight: 500; color: #595959; }
+.article-intro h1 { font-size: 24px; font-weight: 600; line-height: 32px; letter-spacing: -.02em; margin-bottom: 16px; }
+.article-intro > p { font-size: 17px; line-height: 1.6; font-weight: 500; text-wrap: pretty; color: #595959; }
 .article-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; line-height: 1.7; color: #767676; margin-top: 24px; }
 .article-intro > .article-updated { font-size: 13px; font-weight: 400; line-height: 1.7; color: var(--color-muted); margin: -8px 0 16px; }
 .article-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 18px; }
@@ -107,13 +107,13 @@ section[id] { scroll-margin-top: 24px; }
 .app-screens img { border-radius: 14px; }
 .article-figure .inline-link { text-decoration: underline; text-underline-offset: 3px; }
 .article-body section + section { margin-top: 40px; }
-.article-body h2 { font-size: 18px; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
-.article-body p { font-size: 16px; line-height: 1.85; color: #595959; }
+.article-body h2 { font-size: 17px; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+.article-body p { font-size: 16px; line-height: 1.7; color: #595959; }
 .article-decisions { display: grid; gap: 24px; }
 .article-decisions h3 { font-size: 16px; font-weight: 500; line-height: 1.6; margin-bottom: 8px; }
 .article-related { margin-top: 56px; }
-.article-related h2 { color: #767676; font-size: 16px; font-weight: 400; margin-bottom: 16px; }
-.plain-entry { display: inline; font-size: 20px; font-weight: 500; line-height: 1.65; }
+.article-related h2 { color: #767676; font-size: 14px; font-weight: 400; margin-bottom: 16px; }
+.plain-entry { display: inline; font-size: 17px; font-weight: 500; line-height: 1.6; }
 .plain-entry:hover { text-decoration: underline; text-underline-offset: 4px; }
 .plain-entry > span { color: #767676; font-weight: 400; }
 .system-project-link { margin-top: 28px; }
@@ -122,10 +122,10 @@ section[id] { scroll-margin-top: 24px; }
 
 .workflow-article { width: min(var(--page-width), calc(100% - 48px)); padding: 72px 0 80px; }
 .workflow-article > header + div { margin-top: 40px; }
-.workflow-article .article-intro .workflow-opening { font-size: 16px; font-weight: 400; line-height: 1.85; margin-top: 24px; }
+.workflow-article .article-intro .workflow-opening { font-size: 16px; font-weight: 400; line-height: 1.7; margin-top: 24px; }
 .workflow-article > section, .workflow-article > .workflow-reference { margin-top: 48px; }
-.workflow-article h2 { color: #262626; font-size: 18px; font-weight: 600; line-height: 1.5; margin-bottom: 20px; }
-.workflow-article section p { max-width: none; color: #595959; font-size: 16px; line-height: 1.85; }
+.workflow-article h2 { color: #262626; font-size: 17px; font-weight: 600; line-height: 1.5; margin-bottom: 20px; }
+.workflow-article section p { max-width: none; color: #595959; font-size: 16px; line-height: 1.7; }
 .workflow-article .system-principles { max-width: none; gap: 28px; }
 .workflow-article h3 { font-size: 16px; font-weight: 500; line-height: 1.6; margin-bottom: 8px; }
 .workflow-reference { display: grid; gap: 40px; }
@@ -181,7 +181,7 @@ section[id] { scroll-margin-top: 24px; }
   .workflow-service { grid-template-columns: 1fr; gap: 2px; }
   .project-article { padding-top: 32px; }
   .article-intro { margin-top: 32px; }
-  .article-intro > p { font-size: 18px; }
+  .article-intro > p, .plain-entry { font-size: 16px; }
   .article-footer { flex-wrap: wrap; }
   .personal-home { padding-top: 64px; padding-bottom: 72px; }
   .personal-intro > p { font-size: 16px; }
